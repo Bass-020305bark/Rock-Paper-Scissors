@@ -12,6 +12,12 @@ document.querySelector(".view").style.display = "none";
 
 document.querySelector(".select").style.display = "block";
 
+document.querySelector(".btnRestart").style.display = "none";
+
+document.getElementById("wait").style.display = "block";
+
+document.querySelector(".quit").style.display = "none";
+
 select.addEventListener("click", (e) => {
     if (e.target.tagName == "IMG") {
         document.querySelector(".view").style.display = "block";
@@ -157,12 +163,23 @@ select.addEventListener("click", (e) => {
             setTimeout(view, 3000);
         }
         if (computerScore == 5) {
+
+            document.querySelector(".btnRestart").style.display = "block";
+            document.getElementById("wait").style.display = "none";
+            document.querySelector(".quit").style.display = "block";
+
             document.querySelector(".view").style.display = "block";
             document.querySelector(".select").style.display = "none";
             document.querySelector(".view .image").style.display = "none";
             document.querySelector(".result").textContent = "Computer Win 💻";
+
         }
         if (score == 5) {
+
+            document.querySelector(".btnRestart").style.display = "block";
+            document.getElementById("wait").style.display = "none";
+            document.querySelector(".quit").style.display = "block";
+
             document.querySelector(".view").style.display = "block";
             document.querySelector(".select").style.display = "none";
             document.querySelector(".view .image").style.display = "none";
@@ -174,4 +191,8 @@ select.addEventListener("click", (e) => {
 
 document.querySelector(".btnRestart").addEventListener("click", () => {
     location.reload();
+})
+
+document.querySelector(".quit").addEventListener("click", () => {
+    location.href = "/";
 })

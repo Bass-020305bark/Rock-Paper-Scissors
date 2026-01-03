@@ -17,6 +17,12 @@ document.querySelector(".select").style.display = "block";
 
 document.querySelector(".loading-par").style.display = "none";
 
+document.querySelector(".btnRestart").style.display = "none";
+
+document.getElementById("wait").style.display = "block";
+
+document.querySelector(".quit").style.display = "none";
+
 var player2Value = "";
 var yourValue = "";
 
@@ -94,21 +100,33 @@ clientSocket.on("Ready-to-validate" , ()=>{
 
     document.querySelector(".loading-par").style.display = "none";
 
+
+
     console.log(score,p2Score);
 
     scores[0].textContent = score;
     scores[1].textContent = p2Score;
 
     if (p2Score < 5 && score < 5) {
-        setTimeout(view, 6000);
+        setTimeout(view, 4000);
     }
     if (p2Score == 5) {
+
+        document.querySelector(".btnRestart").style.display = "block";
+        document.getElementById("wait").style.display = "none";
+        document.querySelector(".quit").style.display = "block";
+
         document.querySelector(".view").style.display = "block";
         document.querySelector(".select").style.display = "none";
         document.querySelector(".view .image").style.display = "none";
         document.querySelector(".result").textContent = "Player 2 Win 👎 ";
     }
     if (score == 5) {
+
+        document.querySelector(".btnRestart").style.display = "block";
+        document.getElementById("wait").style.display = "none";
+        document.querySelector(".quit").style.display = "block";
+
         document.querySelector(".view").style.display = "block";
         document.querySelector(".select").style.display = "none";
         document.querySelector(".view .image").style.display = "none";
@@ -224,4 +242,7 @@ select.addEventListener("click", async(e) => {
 
 document.querySelector(".btnRestart").addEventListener("click", () => {
     location.reload();
+})
+document.querySelector(".quit").addEventListener("click", () => {
+    location.href = "/";
 })
