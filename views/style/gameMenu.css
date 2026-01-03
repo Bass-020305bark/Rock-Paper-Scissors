@@ -1,0 +1,106 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+html{
+    width: 100vw;
+    height: 100vh;
+}
+body {
+    width: 100vw;
+    height: 100vh;
+    background-color: #171D3F;
+}
+header{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.heading{
+    width: 55%;
+    height: 80%;
+    padding: 20px;
+    border: 2px solid rgb(224, 224, 224);
+    display: flex;
+    align-items: center ;
+    justify-content: space-between;
+    border-radius: 15px;
+}
+.rules-image{
+    width: 130px;
+}
+.game-menus{
+    width: 100%;
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5%;
+}
+.game-menus h1{
+    font-size: 38px;
+    color: rgb(224, 224, 224);
+}
+.game-menus button{
+    width: 350px;
+    height: 55px;
+    font-size: 18px;
+    font-weight: bolder;
+    color: rgb(224, 224, 224);
+    background-color: #DC3D59;
+    border: none;
+    border-radius: 6px;
+    transition: .3s;
+    cursor: pointer;
+    box-shadow: rgba(83, 83, 83, 0.25) 0px 54px 55px, rgba(80, 80, 80, 0.12) 0px -12px 30px, rgba(70, 70, 70, 0.12) 0px 4px 6px, rgba(43, 43, 43, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.game-menus button:hover{
+    transform: translateY(-4px);
+}
+#btn_two_player{
+    background-color: #8B58DA;
+}
+
+.join-room{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3%;
+}
+.team-code-par{
+    width: 250px;
+    height: 70px;
+}
+.team-code{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #F07D10;
+    letter-spacing: 8px;
+    font-weight: lighter;
+    border-radius: 10px;
+}
+#join-room{
+    background-color: green;
+}
+.join-room button{
+    width: 100px;
+    height: 40px;
+    font-size: 16px;
+    background-color: green;
+}
+.join-room input{
+    width: 250px;
+    height: 40px;
+    border-radius: 6px;
+    outline: none;
+    border: none;
+    padding: 0px 20px;
+}

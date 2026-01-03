@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style/gameMenu.css">
+    <title>Game menu</title>
+</head>
+<body>
+    <header>
+        <div class="heading">
+            <img src="./images/logo.svg" alt="">
+            <img src="./images/image-rules-bonus.svg" alt="" class="rules-image">
+        </div>
+    </header>
+    <div class="game-menus">
+        <div class="team-code-par">
+            <div class="team-code">
+                <h1>dvdvhb</h1>
+            </div>
+        </div>
+        <h1>Menu</h1>
+        <button id="btn_play_computer">Play with Computer</button>
+        <button id="btn_two_player">Create Room</button>
+        <button id="join-room">Join Room</button>
+        <div class="join-room-par">
+            <div class="join-room">
+                <input type="text" class="room-Code" placeholder="Enter team code...">
+                <button id="btn-join-room">Join</button>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="/socket.io/socket.io.js"></script>
+<script src="./script/menu.js"></script>
+</html>

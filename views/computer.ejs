@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture</title>
+    <link rel="stylesheet" href="./style/computer.css">
+</head>
+
+<body>
+    <div class="scoreBoard">
+        <div class="scoreCard">
+            <div class="uScores">
+                <h4>Player Score</h4>
+                <h1 class="score">0</h1>
+            </div>
+            <div class="Bgimg"></div>
+            <div class="cScores">
+                <h4>Computer Score</h4>
+                <h1 class="score">0</h1>
+            </div>
+        </div>
+    </div>
+    <div class="select">
+        <div class="selectChoice">
+            <div class="container">
+                <img src="./images/rock.svg" alt="" class="rock">
+            </div>
+            <div class="container">
+                <img src="./images/paper.svg" alt="" class="paper">
+                <img src="./images/scissors.svg" alt="" class="scissors">
+            </div>
+            <div class="container">
+                <img src="./images/spock.svg" alt="" class="spock">
+                <img src="./images/lizard.svg" alt="" class="lizard">
+            </div>
+        </div>
+    </div>
+    <div class="view">
+        <div class="viewChoice">
+            <div class="image">
+                <img src="" alt="" id="img1">
+                <img src="" alt="" id="img2">
+            </div>
+            <h1 class="result"></h1>
+            <br>
+            <button class="btnRestart">Restart</button>
+        </div>
+    </div>
+</body>
+<script src="/socket.io/socket.io.js"></script>
+<script src="./script/computer.js"></script>
+
+</html>
