@@ -8,6 +8,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const app = express();
+let roomFull = false;
 
 app.set('view engine' , 'ejs');
 app.set("views",path.join(__dirname,"views"));
@@ -16,7 +17,7 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(express.static(path.join(__dirname,"views")));
 
-let PORT = 8080;
+let PORT = 3001;
 
 const server = http.createServer(app);
 
@@ -41,7 +42,18 @@ io.on("connection" , (socket)=>{
 
     
     socket.on("join-room" , (room)=>{
-        socket.join(room);
+        const roomSize = io.sockets.adapter.rooms.get(room)?.size || 0;
+        if(roomSize>=2){
+            roomFull = true;
+            io.emit("roomFull");
+        }
+        else if(roomFull){
+            io.emit("roomFull");
+        }
+        else{
+            console.log(roomSize);
+            socket.join(room);
+        }
     })
 
     socket.on("player1-value" , ({p1_value,roomName})=>{

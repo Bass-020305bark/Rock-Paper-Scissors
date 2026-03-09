@@ -1,5 +1,3 @@
-
-
 const clientSocket = io();
 
 let select = document.querySelector(".selectChoice");
@@ -28,6 +26,12 @@ var yourValue = "";
 
 clientSocket.on("player2-value" , (p1_value)=>{
         player2Value = p1_value;
+})
+
+
+clientSocket.on("roomFull" , ()=>{
+    location.href = "/";
+    alert("Room full");
 })
 
 clientSocket.on("Ready-to-validate" , ()=>{
